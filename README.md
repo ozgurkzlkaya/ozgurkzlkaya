@@ -14,7 +14,7 @@
 
 ## About
 
-Final-year Computer Engineering student at Fırat University, with an expected graduation in 2027. Experienced in backend, web and mobile development through software engineering internships. Interested in applied AI, enterprise automation and reliable software systems.
+Final-year Computer Engineering student at Fırat University, expected to graduate in 2027. Hands-on experience in backend, web and mobile development through software engineering internships. Focused on applied AI, enterprise automation and building reliable, scalable software systems.
 
 ## Technical Skills
 
