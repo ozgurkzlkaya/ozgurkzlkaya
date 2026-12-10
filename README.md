@@ -1,79 +1,108 @@
-
 <div align="center">
 
 # Ahmet Özgür Kızılkaya
 
-**Computer Engineering Student | Full-Stack Software Developer**
+**Computer Engineering Student | Software Developer | Applied AI & Intelligent Automation**
 
-*Building practical software across web, mobile, backend systems and applied AI.*
+*Building reliable software, intelligent applications and data-driven solutions.*
 
-[![GitHub](https://img.shields.io/badge/GitHub-ozgurkzlkaya-181717?logo=github&logoColor=white)](https://github.com/ozgurkzlkaya)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-0A66C2?logo=gmail&logoColor=white)](mailto:ozgurkizilkaayaa@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ozgurkzlkaya)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ozgurrist/)
+[![Email](https://img.shields.io/badge/Email-Contact-0A66C2?style=flat-square&logo=gmail&logoColor=white)](mailto:ozgurkizilkaayaa@gmail.com)
 
 </div>
 
 ## About Me
 
-I am a Computer Engineering student at **Fırat University** (expected graduation: **2027**) with hands-on experience building web, mobile and backend applications. During my internships at **PİR Yazılım ve Teknoloji** and **Miltera Elektronik ve Yazılım Teknolojileri**, I worked on customer support and technical service management platforms.
+I am a final-year Computer Engineering student at **Fırat University (expected graduation: 2027)** with hands-on experience in backend, web and mobile development through internships at **PİR Yazılım ve Teknoloji** and **Miltera Elektronik ve Yazılım Teknolojileri**.
 
-I am interested in **full-stack development, backend architecture, databases, applied machine learning and financial technology**.
+My interests include backend engineering, applied AI, enterprise automation and financial technology. I focus on translating business requirements into maintainable software, with an emphasis on API design, data management, testing and documentation.
+
+I am interested in internship and early-career opportunities in software engineering, applied AI and digital transformation.
+
+## Microsoft Credentials
+
+| Microsoft Applied Skills | Earned |
+| --- | --- |
+| [Create and manage automated processes by using Power Automate](https://learn.microsoft.com/en-us/credentials/applied-skills/create-and-manage-automated-processes-by-using-power-automate/) | Nov 2026 |
+| [Create an agent in Microsoft Copilot Studio](https://learn.microsoft.com/en-us/credentials/applied-skills/create-an-agent-in-microsoft-copilot-studio/) | Nov 2026 |
 
 ## Technical Skills
 
-| Area | Technologies |
+| Domain | Technologies |
 | --- | --- |
 | Languages | Python, C#, TypeScript, JavaScript, SQL |
-| Web & Mobile | React, React Native, Expo |
-| Backend | ASP.NET Core Web API, FastAPI |
-| Databases | Microsoft SQL Server, PostgreSQL, SQLite |
-| AI / ML | TensorFlow, MobileNetV2, Transfer Learning |
-| Tools | Git, GitHub |
+| Backend & APIs | FastAPI, ASP.NET Core Web API, Hono, REST APIs, SQLAlchemy |
+| Web & Mobile | React, Next.js, Material UI, React Native, Expo |
+| Databases & Caching | PostgreSQL, Microsoft SQL Server, SQLite, Redis |
+| AI & Machine Learning | TensorFlow, CNNs, MobileNetV2, Transfer Learning |
+| AI Agents & Automation | Microsoft Copilot Studio, Power Automate |
+| Infrastructure & Data Migrations | Docker, Git, GitHub Actions, Alembic |
+| Engineering Practices | Automated testing, CI/CD, JWT authentication, role-based access control |
 
 ## Featured Projects
 
+### [NewsBot Trader Intelligence V2](https://github.com/ozgurkzlkaya/newsbot-trader-intelligence-v2)
+
+An AI-powered financial news intelligence platform for structured market monitoring and analysis. Currently under active development and validation.
+
+- News ingestion, deduplication, classification and source-grounded information extraction.
+- Asset relevance analysis, watchlist matching and Telegram notifications.
+- Trader dashboard, automated tests and security validation workflows.
+
+**Stack:** Python · FastAPI · Next.js · PostgreSQL · Redis · SQLAlchemy · Alembic · Docker
+
 ### [SupportFlow — Customer Support Platform](https://github.com/ozgurkzlkaya/SupportFlow)
 
-Role-based customer support and ticket management platform developed during my internship at PİR Yazılım. Worked on the database, backend API, web frontend and mobile application.
+Role-based customer support and ticket management platform developed during my internship at PİR Yazılım. Contributed to database design, backend APIs, web and mobile applications.
 
 **Stack:** ASP.NET Core Web API · SQL Server · React · React Native · Expo · TypeScript
 
 ### [Miltera-Support — Technical Service Management](https://github.com/ozgurkzlkaya/Miltera-Support)
 
-Technical service portal for tracking product lifecycles from manufacturing and testing to delivery, warranty, fault reports, repairs and end-of-life. Designed around administrator, technical service personnel and customer roles.
+Technical service portal supporting product lifecycle tracking, warranty, fault reporting and repair workflows for administrators, technical personnel and customers.
 
-**Stack:** React · TypeScript · JavaScript · PostgreSQL · Microsoft SQL Server
+**Stack:** Next.js · TypeScript · Material UI · Hono · PostgreSQL · Drizzle ORM · Docker
 
-### [PneumoniaAI — Chest X-Ray Classification](https://github.com/ozgurkzlkaya/PneumoniaAI-ChestXRay-Classification-Segmentation)
+### [PneumoniaAI — Medical Image Classification](https://github.com/ozgurkzlkaya/PneumoniaAI-ChestXRay-Classification-Segmentation)
 
-Medical image classification project exploring deep learning to distinguish normal chest X-rays, bacterial pneumonia and viral pneumonia.
+Academic deep learning project exploring three-class chest X-ray classification: normal, bacterial pneumonia and viral pneumonia. Includes baseline CNN and MobileNetV2 transfer learning experiments, model evaluation and academic documentation.
 
-**Stack:** Python · TensorFlow · MobileNetV2 · Transfer Learning
+**Stack:** Python · TensorFlow · CNN · MobileNetV2
 
-### [CostaAlgorithmicTrade — Algorithmic Trading Research](https://github.com/ozgurkzlkaya/CostaAlgorithmicTrade)
+### [Cross-Exchange Spot Arbitrage](https://github.com/ozgurkzlkaya/crypto_spot_arbitrage)
 
-Experiments in financial market analysis and algorithmic trading software.
+Financial technology research exploring cross-exchange price discrepancies and execution constraints, including fees and slippage.
 
-**Focus:** Python · Market Data · Quantitative Analysis
+**Focus:** Python · Exchange APIs · Market Data · Arbitrage Research
+
+### [CostaAlgorithmicTrade](https://github.com/ozgurkzlkaya/CostaAlgorithmicTrade)
+
+Software experiments in financial market analysis and algorithmic trading research.
+
+**Focus:** Python · Quantitative Analysis · Market Data
 
 ## Experience
 
 **Software Development Intern — PİR Yazılım ve Teknoloji**  
-*August 2026*
+August 2026
 
-- Worked on SupportFlow's web and mobile applications, database and backend API.
+Contributed to customer support software across database, backend, web and mobile layers.
 
 **Software Development Intern — Miltera Elektronik ve Yazılım Teknolojileri**  
-*August 2025*
+August 2025
 
-- Worked on a technical service and product lifecycle tracking portal with multiple user roles.
+Contributed to technical service management software and role-based product lifecycle workflows.
+
+## Currently Learning
+
+- Microsoft Foundry, Azure AI Services and AI agent development
+- Model Context Protocol (MCP), multimodal AI and intelligent document processing
+- Cloud-native architecture and enterprise data analytics
 
 ## Education & Languages
 
-- **B.Sc. in Computer Engineering**, Fırat University — Expected 2027
-- **English:** B2 (Upper Intermediate)
+**B.Sc. in Computer Engineering** — Fırat University  
+Expected graduation: 2027
 
-## Contact
-
-- **Email:** [ozgurkizilkaayaa@gmail.com](mailto:ozgurkizilkaayaa@gmail.com)
-- **GitHub:** [github.com/ozgurkzlkaya](https://github.com/ozgurkzlkaya)
-  
+**Languages:** Turkish (Native) · English (B2 — Upper Intermediate)
