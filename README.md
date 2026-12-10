@@ -1,14 +1,24 @@
+<div align="center">
+
 # Ahmet Özgür Kızılkaya
 
 **Computer Engineering Student | Software Development | Applied AI & Automation**
 
-[LinkedIn](https://www.linkedin.com/in/ozgurrist/) · [Email](mailto:ozgurkizilkaayaa@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ozgurrist/)
+[![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/ozgurkzlkaya)
+[![Email](https://img.shields.io/badge/Email-475569?style=flat-square&logo=gmail&logoColor=white)](mailto:ozgurkizilkaayaa@gmail.com)
+
+</div>
+
+---
 
 ## About
 
-Final-year Computer Engineering student at Fırat University, graduating in 2027. Experienced in backend, web and mobile development through software engineering internships. Interested in applied AI, enterprise automation and reliable software systems.
+Final-year Computer Engineering student at Fırat University, with an expected graduation in 2027. Experienced in backend, web and mobile development through software engineering internships. Interested in applied AI, enterprise automation and reliable software systems.
 
 ## Technical Skills
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-00897B?style=flat-square&logo=fastapi&logoColor=white) ![React](https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 | Area | Technologies |
 | --- | --- |
@@ -36,8 +46,10 @@ Final-year Computer Engineering student at Fırat University, graduating in 2027
 
 ## Microsoft Credentials
 
-- [Microsoft Applied Skills: Create and manage automated processes by using Power Automate](https://learn.microsoft.com/api/credentials/share/tr-tr/ozgurkizilkaya/6E05F0B8424B96E9?sharingId=812DDC1FD8C178F3) — Nov 2026
-- [Microsoft Applied Skills: Create an agent in Microsoft Copilot Studio](https://learn.microsoft.com/api/credentials/share/tr-tr/ozgurkizilkaya/DE5ACD2786D8D774?sharingId=812DDC1FD8C178F3) — Nov 2026
+| Microsoft Applied Skills | Earned | Verification |
+| --- | --- | --- |
+| Create and manage automated processes by using Power Automate | Nov 2026 | [![Verify Power Automate credential](https://img.shields.io/badge/Verify-2563EB?style=flat-square)](https://learn.microsoft.com/api/credentials/share/tr-tr/ozgurkizilkaya/6E05F0B8424B96E9?sharingId=812DDC1FD8C178F3) |
+| Create an agent in Microsoft Copilot Studio | Nov 2026 | [![Verify Copilot Studio credential](https://img.shields.io/badge/Verify-2563EB?style=flat-square)](https://learn.microsoft.com/api/credentials/share/tr-tr/ozgurkizilkaya/DE5ACD2786D8D774?sharingId=812DDC1FD8C178F3) |
 
 ## Professional Development
 
