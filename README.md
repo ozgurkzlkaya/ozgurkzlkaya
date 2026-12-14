@@ -1,4 +1,5 @@
- <div align="center">
+
+<div align="center">
 
 # Ahmet Özgür Kızılkaya
 
@@ -14,7 +15,9 @@
 
 ## About
 
-Final-year Computer Engineering student at Fırat University, expected to graduate in 2027. Practical experience in backend, web and mobile development through software engineering internships. Focused on applied AI, enterprise automation and reliable software engineering.
+Final-year Computer Engineering student at Fırat University, expected to graduate in 2027. Practical experience in backend, web and mobile development through software engineering internships.
+
+Focused on applied AI, enterprise automation, AI-assisted software development and reliable software engineering. Interested in integrating emerging AI technologies and agentic workflows into real-world software systems to improve development efficiency, code quality and maintainability.
 
 ## Technical Skills
 
@@ -25,6 +28,7 @@ Final-year Computer Engineering student at Fırat University, expected to gradua
 ![React](https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
 
 | Area | Technologies |
 | --- | --- |
@@ -33,6 +37,7 @@ Final-year Computer Engineering student at Fırat University, expected to gradua
 | Frontend & Mobile | React, Next.js, React Native, Expo |
 | Databases | PostgreSQL, SQL Server, SQLite, Redis |
 | AI & Machine Learning | TensorFlow, Streamlit |
+| AI-Assisted Development | Claude Code, Prompt Engineering, Agentic Coding Workflows |
 | Microsoft Power Platform | Power Apps, Power Automate, Copilot Studio, Power Fx |
 | Engineering | Docker, Git, GitHub Actions, CI/CD, automated testing |
 
@@ -51,18 +56,36 @@ Final-year Computer Engineering student at Fırat University, expected to gradua
 | [PneumoniaAI](https://github.com/ozgurkzlkaya/PneumoniaAI-ChestXRay-Classification-Segmentation) | Academic chest X-ray classification and lung segmentation research. Not for clinical use. | Python, TensorFlow, MobileNetV2, U-Net, Streamlit |
 | [Cross-Exchange Spot Arbitrage](https://github.com/ozgurkzlkaya/crypto_spot_arbitrage) | Market data scanner for cross-exchange price discrepancies; no live execution. | Python, Exchange APIs |
 
-## Microsoft Credentials
+## Professional Credentials
 
-| Microsoft Applied Skills | Earned | Verification |
+### Microsoft Applied Skills
+
+| Credential | Earned | Verification |
 | --- | --- | --- |
 | Create and manage canvas apps with Power Apps | Dec 2026 | [![Verify Power Apps credential](https://img.shields.io/badge/Verify-2563EB?style=flat-square)](https://learn.microsoft.com/api/credentials/share/tr-tr/ozgurkizilkaya/3208F7890B0C8A5?sharingId=812DDC1FD8C178F3) |
 | Create an agent in Microsoft Copilot Studio | Nov 2026 | [![Verify Copilot Studio credential](https://img.shields.io/badge/Verify-2563EB?style=flat-square)](https://learn.microsoft.com/api/credentials/share/tr-tr/ozgurkizilkaya/6E05F0B8424B96E9?sharingId=812DDC1FD8C178F3) |
 | Create and manage automated processes by using Power Automate | Nov 2026 | [![Verify Power Automate credential](https://img.shields.io/badge/Verify-2563EB?style=flat-square)](https://learn.microsoft.com/api/credentials/share/tr-tr/ozgurkizilkaya/DE5ACD2786D8D774?sharingId=812DDC1FD8C178F3) |
 
+### Anthropic — Claude Academy
+
+| Course Completion Badge | Earned | Assessment | Verification |
+| --- | --- | --- | --- |
+| Claude Code in Action | Dec 2026 | 100% | [![Verify Claude Code credential](https://img.shields.io/badge/Verify-D97757?style=flat-square)](https://academy.claude.com/badges/4488af99-3827-4ef8-873a-55c710d279cd) |
+
 ## Professional Development
 
-- [Microsoft Learn: Get started with Azure AI apps and agents](https://learn.microsoft.com/en-us/training/paths/get-started-ai-apps-agents/) — Completed Dec 2026
-- Currently learning: Microsoft Power BI, Microsoft Foundry and Azure AI.
+### Completed Learning
+
+- [Microsoft Learn: Get started with Azure AI apps and agents](https://learn.microsoft.com/en-us/training/paths/get-started-ai-apps-agents/) — Dec 2026
+- Anthropic Claude Code: Agentic coding, context management, task planning, checkpointing, Model Context Protocol (MCP), automated code review and GitHub integration.
+
+### Current Learning Focus
+
+- Large Language Models (LLMs) and AI application development
+- Claude API and Model Context Protocol (MCP)
+- Microsoft Foundry and Azure AI
+- Microsoft Power BI and data analytics
+- Cloud-native development and container orchestration
 
 ## Education & Languages
 
