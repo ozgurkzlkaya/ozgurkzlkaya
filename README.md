@@ -17,7 +17,9 @@
 
 Final-year Computer Engineering student at Fırat University, expected to graduate in 2027. Practical experience in backend, web and mobile development through software engineering internships.
 
-Focused on applied AI, enterprise automation, AI-assisted software development and reliable software engineering. Interested in integrating emerging AI technologies and agentic workflows into real-world software systems to improve development efficiency, code quality and maintainability.
+Focused on applied AI, enterprise automation, AI application development and reliable software engineering.
+
+Interested in integrating Large Language Models (LLMs), AI agents, Model Context Protocol (MCP) and agentic workflows into real-world software systems to improve development efficiency, code quality, scalability and maintainability.
 
 ## Technical Skills
 
@@ -29,15 +31,19 @@ Focused on applied AI, enterprise automation, AI-assisted software development a
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![Claude API](https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![MCP](https://img.shields.io/badge/Model_Context_Protocol-475569?style=flat-square)
 
-| Area | Technologies |
+| Area | Technologies & Concepts |
 | --- | --- |
 | Languages | Python, C#, TypeScript, JavaScript, SQL |
 | Backend | FastAPI, ASP.NET Core, Hono, REST APIs |
 | Frontend & Mobile | React, Next.js, React Native, Expo |
 | Databases | PostgreSQL, SQL Server, SQLite, Redis |
 | AI & Machine Learning | TensorFlow, Streamlit |
-| AI-Assisted Development | Claude Code, Prompt Engineering, Agentic Coding Workflows |
+| AI Application Development | Claude API, LLM Integration, Tool Use, MCP, AI Agents |
+| AI Engineering Concepts | Prompt Engineering, Prompt Evaluation, Prompt Caching, Structured Outputs |
+| AI-Assisted Development | Claude Code, Agentic Coding Workflows, Context Management |
 | Microsoft Power Platform | Power Apps, Power Automate, Copilot Studio, Power Fx |
 | Engineering | Docker, Git, GitHub Actions, CI/CD, automated testing |
 
@@ -70,19 +76,24 @@ Focused on applied AI, enterprise automation, AI-assisted software development a
 
 | Course Completion Badge | Earned | Assessment | Verification |
 | --- | --- | --- | --- |
+| Building with the Claude API | Dec 2026 | Completed | — |
 | Claude Code in Action | Dec 2026 | 100% | [![Verify Claude Code credential](https://img.shields.io/badge/Verify-D97757?style=flat-square)](https://academy.claude.com/badges/4488af99-3827-4ef8-873a-55c710d279cd) |
 
 ## Professional Development
 
 ### Completed Learning
 
+- **Anthropic — Building with the Claude API:** API integration, prompt engineering, automated prompt evaluation, tool use, MCP, agentic workflows, prompt caching, citations and multimodal AI applications.
+- **Anthropic — Claude Code in Action:** Agentic coding, context management, task planning, checkpointing, Model Context Protocol (MCP), automated code review and GitHub integration.
 - [Microsoft Learn: Get started with Azure AI apps and agents](https://learn.microsoft.com/en-us/training/paths/get-started-ai-apps-agents/) — Dec 2026
-- Anthropic Claude Code: Agentic coding, context management, task planning, checkpointing, Model Context Protocol (MCP), automated code review and GitHub integration.
 
 ### Current Learning Focus
 
-- Large Language Models (LLMs) and AI application development
-- Claude API and Model Context Protocol (MCP)
+- Production-oriented LLM application development
+- Advanced AI agents and multi-agent architectures
+- Model Context Protocol (MCP) server development
+- LLM evaluation, observability and reliability
+- Retrieval-Augmented Generation (RAG)
 - Microsoft Foundry and Azure AI
 - Microsoft Power BI and data analytics
 - Cloud-native development and container orchestration
