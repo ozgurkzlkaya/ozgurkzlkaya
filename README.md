@@ -15,11 +15,11 @@
 
 ## About
 
-Final-year Computer Engineering student at Fırat University, expected to graduate in 2027. Practical experience in backend, web and mobile development through software engineering internships.
+Final-year Computer Engineering student at Fırat University, expected to graduate in 2027, with practical experience in backend, web and mobile development through software engineering internships.
 
-Focused on applied AI, enterprise automation, AI application development and reliable software engineering.
+Focused on software engineering, applied artificial intelligence, enterprise automation and AI application development.
 
-Interested in integrating Large Language Models (LLMs), AI agents, Model Context Protocol (MCP) and agentic workflows into real-world software systems to improve development efficiency, code quality, scalability and maintainability.
+Interested in integrating Large Language Models (LLMs), AI agents, Model Context Protocol (MCP) and agentic workflows into real-world software systems, with an emphasis on reliability, scalability, maintainability and engineering quality.
 
 ## Technical Skills
 
@@ -36,16 +36,16 @@ Interested in integrating Large Language Models (LLMs), AI agents, Model Context
 
 | Area | Technologies & Concepts |
 | --- | --- |
-| Languages | Python, C#, TypeScript, JavaScript, SQL |
-| Backend | FastAPI, ASP.NET Core, Hono, REST APIs |
+| Programming Languages | Python, C#, TypeScript, JavaScript, SQL |
+| Backend Development | FastAPI, ASP.NET Core, Hono, REST APIs |
 | Frontend & Mobile | React, Next.js, React Native, Expo |
-| Databases | PostgreSQL, SQL Server, SQLite, Redis |
+| Databases & Caching | PostgreSQL, SQL Server, SQLite, Redis |
 | AI & Machine Learning | TensorFlow, Streamlit |
-| AI Application Development | Claude API, LLM Integration, Tool Use, MCP, AI Agents |
-| AI Engineering Concepts | Prompt Engineering, Prompt Evaluation, Prompt Caching, Structured Outputs |
+| AI Application Development | Claude API, LLM Integration, Tool Use, Function Calling, MCP, AI Agents |
+| AI Engineering Concepts | Prompt Engineering, Prompt Evaluation, Prompt Caching, Structured Outputs, Citations |
 | AI-Assisted Development | Claude Code, Agentic Coding Workflows, Context Management |
 | Microsoft Power Platform | Power Apps, Power Automate, Copilot Studio, Power Fx |
-| Engineering | Docker, Git, GitHub Actions, CI/CD, automated testing |
+| Software Engineering & DevOps | Docker, Git, GitHub Actions, CI/CD, Automated Testing |
 
 ## Experience
 
@@ -54,7 +54,7 @@ Interested in integrating Large Language Models (LLMs), AI agents, Model Context
 
 ## Featured Projects
 
-| Project | Description | Core stack |
+| Project | Description | Core Stack |
 | --- | --- | --- |
 | [NewsBot Trader Intelligence V2](https://github.com/ozgurkzlkaya/newsbot-trader-intelligence-v2) | AI-powered financial news intelligence and market monitoring platform. In development. | Python, FastAPI, Next.js, PostgreSQL, Redis |
 | [SupportFlow](https://github.com/ozgurkzlkaya/SupportFlow) | Role-based customer support platform with web, mobile and Gmail integration. | ASP.NET Core, SQL Server, React, React Native |
@@ -76,16 +76,34 @@ Interested in integrating Large Language Models (LLMs), AI agents, Model Context
 
 | Course Completion Badge | Earned | Assessment | Verification |
 | --- | --- | --- | --- |
-| Building with the Claude API | Dec 2026 | Completed | — |
+| Building with the Claude API | Dec 2026 | Completed | [![Verify Claude API credential](https://img.shields.io/badge/Verify-D97757?style=flat-square)](https://academy.claude.com/verify/a1a92f167ff6eda2bf2b4770d7758a1a) |
 | Claude Code in Action | Dec 2026 | 100% | [![Verify Claude Code credential](https://img.shields.io/badge/Verify-D97757?style=flat-square)](https://academy.claude.com/badges/4488af99-3827-4ef8-873a-55c710d279cd) |
 
 ## Professional Development
 
 ### Completed Learning
 
-- **Anthropic — Building with the Claude API:** API integration, prompt engineering, automated prompt evaluation, tool use, MCP, agentic workflows, prompt caching, citations and multimodal AI applications.
-- **Anthropic — Claude Code in Action:** Agentic coding, context management, task planning, checkpointing, Model Context Protocol (MCP), automated code review and GitHub integration.
-- [Microsoft Learn: Get started with Azure AI apps and agents](https://learn.microsoft.com/en-us/training/paths/get-started-ai-apps-agents/) — Dec 2026
+**Anthropic — Building with the Claude API**
+
+- Claude API integration and LLM application development
+- Prompt engineering and automated prompt evaluation
+- Tool use and function calling
+- Model Context Protocol (MCP)
+- AI agents and agentic workflows
+- Prompt caching and API optimization
+- Structured outputs, citations and multimodal AI applications
+
+**Anthropic — Claude Code in Action**
+
+- AI-assisted software development and agentic coding
+- Context management and task planning
+- Checkpointing and development workflows
+- Model Context Protocol (MCP)
+- Automated code review and GitHub integration
+
+**Microsoft Learn**
+
+- [Get started with Azure AI apps and agents](https://learn.microsoft.com/en-us/training/paths/get-started-ai-apps-agents/) — Dec 2026
 
 ### Current Learning Focus
 
