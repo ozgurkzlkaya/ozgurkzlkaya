@@ -41,7 +41,7 @@ Interested in integrating Large Language Models (LLMs), AI agents, Model Context
 | Frontend & Mobile | React, Next.js, React Native, Expo |
 | Databases & Caching | PostgreSQL, SQL Server, SQLite, Redis |
 | AI & Machine Learning | TensorFlow, Streamlit |
-| AI Application Development | Claude API, LLM Integration, Tool Use, Function Calling, MCP, AI Agents |
+| AI Application Development | Claude API, LLM Integration, Tool Use, Function Calling, MCP (Python SDK), AI Agents |
 | AI Engineering Concepts | Prompt Engineering, Prompt Evaluation, Prompt Caching, Structured Outputs, Citations |
 | AI-Assisted Development | Claude Code, Agentic Coding Workflows, Context Management |
 | Microsoft Power Platform | Power Apps, Power Automate, Copilot Studio, Power Fx |
@@ -76,12 +76,19 @@ Interested in integrating Large Language Models (LLMs), AI agents, Model Context
 
 | Course Completion Badge | Earned | Assessment | Verification |
 | --- | --- | --- | --- |
+| Introduction to Model Context Protocol | Dec 2026 | Completed | — |
 | Building with the Claude API | Dec 2026 | Completed | [![Verify Claude API credential](https://img.shields.io/badge/Verify-D97757?style=flat-square)](https://academy.claude.com/verify/a1a92f167ff6eda2bf2b4770d7758a1a) |
 | Claude Code in Action | Dec 2026 | 100% | [![Verify Claude Code credential](https://img.shields.io/badge/Verify-D97757?style=flat-square)](https://academy.claude.com/badges/4488af99-3827-4ef8-873a-55c710d279cd) |
 
 ## Professional Development
 
 ### Completed Learning
+
+**Anthropic — Introduction to Model Context Protocol**
+
+- MCP client-server architecture and Python SDK
+- Tool discovery and invocation, resources and URI templates
+- Prompt templates and MCP Inspector testing
 
 **Anthropic — Building with the Claude API**
 
