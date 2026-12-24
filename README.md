@@ -76,7 +76,7 @@ Interested in integrating Large Language Models (LLMs), AI agents, Model Context
 
 | Course Completion Badge | Earned | Assessment | Verification |
 | --- | --- | --- | --- |
-| Introduction to Model Context Protocol | Dec 2026 | Completed | — |
+| Introduction to Model Context Protocol | Dec 2026 | Completed | [![Verify MCP credential](https://img.shields.io/badge/Verify-D97757?style=flat-square)](https://academy.claude.com/badges/aee10d18-b47a-4e78-b5a4-4ba906a05ed6) |
 | Building with the Claude API | Dec 2026 | Completed | [![Verify Claude API credential](https://img.shields.io/badge/Verify-D97757?style=flat-square)](https://academy.claude.com/verify/a1a92f167ff6eda2bf2b4770d7758a1a) |
 | Claude Code in Action | Dec 2026 | 100% | [![Verify Claude Code credential](https://img.shields.io/badge/Verify-D97757?style=flat-square)](https://academy.claude.com/badges/4488af99-3827-4ef8-873a-55c710d279cd) |
 
