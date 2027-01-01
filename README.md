@@ -127,4 +127,4 @@ Interested in integrating Large Language Models (LLMs), AI agents, Model Context
 
 **B.Sc. in Computer Engineering** — Fırat University (expected 2027)
 
-Turkish (Native · English B2=
+Turkish (Native · English (B2)
