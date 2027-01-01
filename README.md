@@ -2,7 +2,7 @@
 
 # Ahmet Özgür Kızılkaya
 
-**Computer Engineering Student | Software Development | Applied AI & Automation**
+**Computer Engineering Student · Software Engineering · Applied AI & Enterprise Automation**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ozgurrist/)
 [![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/ozgurkzlkaya)
@@ -12,21 +12,50 @@
 
 ---
 
-## About
+## About Me
 
-Final-year Computer Engineering student at Fırat University (expected graduation: 2027), with internship experience in backend, web and mobile development. Focused on building reliable software systems, applied AI integrations and enterprise automation.
+Final-year Computer Engineering student at Fırat University (expected graduation: 2027), with software development internship experience across backend, web and mobile applications.
 
-## Featured Projects
+I focus on building reliable software systems, integrating AI into practical applications, and automating enterprise workflows. My interests include API design, LLM integration, Model Context Protocol (MCP), and cloud-native software engineering.
 
-| Project | Description | Core Stack |
-| --- | --- | --- |
-| [NewsBot Trader Intelligence V2](https://github.com/ozgurkzlkaya/newsbot-trader-intelligence-v2) | AI-powered financial news intelligence and market monitoring platform. In development. | Python, FastAPI, Next.js, PostgreSQL, Redis |
-| [SupportFlow](https://github.com/ozgurkzlkaya/SupportFlow) | Role-based customer support platform with web, mobile and Gmail integration. | ASP.NET Core, SQL Server, React, React Native |
-| [Miltera-Support](https://github.com/ozgurkzlkaya/Miltera-Support) | Technical service and product lifecycle management portal. | Next.js, TypeScript, Hono, PostgreSQL |
-| [PneumoniaAI](https://github.com/ozgurkzlkaya/PneumoniaAI-ChestXRay-Classification-Segmentation) | Academic chest X-ray classification and lung segmentation research. Not for clinical use. | Python, TensorFlow, MobileNetV2, U-Net, Streamlit |
-| [Cross-Exchange Spot Arbitrage](https://github.com/ozgurkzlkaya/crypto_spot_arbitrage) | Market data scanner for cross-exchange price discrepancies; no live execution. | Python, Exchange APIs |
+## Selected Projects
+
+### NewsBot Trader Intelligence V2
+*Private repository · In development*
+
+Financial news intelligence and market monitoring platform designed to consolidate economic data, financial news and market context for traders.
+
+**Stack:** Python · FastAPI · Next.js · PostgreSQL · Redis
+
+### [SupportFlow](https://github.com/ozgurkzlkaya/SupportFlow)
+Role-based customer support platform combining web and mobile applications with Gmail integration.
+
+**Stack:** ASP.NET Core · SQL Server · React · React Native
+
+### [Miltera-Support](https://github.com/ozgurkzlkaya/Miltera-Support)
+Technical service portal for product lifecycle management and support workflows.
+
+**Stack:** Next.js · TypeScript · Hono · PostgreSQL
+
+### [PneumoniaAI](https://github.com/ozgurkzlkaya/PneumoniaAI-ChestXRay-Classification-Segmentation)
+Academic research project exploring chest X-ray classification and lung segmentation. Not for clinical use.
+
+**Stack:** Python · TensorFlow · MobileNetV2 · U-Net · Streamlit
+
+### [Cross-Exchange Spot Arbitrage](https://github.com/ozgurkzlkaya/crypto_spot_arbitrage)
+Market data scanner for cross-exchange price discrepancies; no live execution.
+
+**Stack:** Python · Exchange APIs
 
 ## Technical Skills
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Claude API](https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-475569?style=flat-square)
 
 | Area | Technologies & Concepts |
 | --- | --- |
@@ -34,14 +63,15 @@ Final-year Computer Engineering student at Fırat University (expected graduatio
 | Backend | FastAPI, ASP.NET Core, Hono, REST APIs |
 | Web & Mobile | React, Next.js, React Native, Expo |
 | Data | PostgreSQL, SQL Server, SQLite, Redis |
-| Applied AI | Claude API, MCP (Python SDK), AI agents, tool calling, structured outputs, prompt evaluation, TensorFlow, Streamlit |
+| Applied AI | Claude API, MCP (Python SDK), AI agents, tool calling, structured outputs, prompt evaluation |
+| Machine Learning | TensorFlow, Streamlit |
 | Enterprise Automation | Power Apps, Power Automate, Copilot Studio, Power Fx |
 | Engineering & DevOps | Docker, Git, GitHub Actions, CI/CD, automated testing, Claude Code |
 
 ## Experience
 
-- **Software Development Intern — PİR Yazılım ve Teknoloji** · Aug 2026
-- **Software Development Intern — Miltera Elektronik ve Yazılım Teknolojileri** · Aug 2025
+- **Software Development Intern — PİR Yazılım ve Teknoloji** · Aug 2026 — Customer support platform development ([SupportFlow](https://github.com/ozgurkzlkaya/SupportFlow)).
+- **Software Development Intern — Miltera Elektronik ve Yazılım Teknolojileri** · Aug 2025 — Technical service portal development ([Miltera-Support](https://github.com/ozgurkzlkaya/Miltera-Support)).
 
 ## Professional Credentials
 
@@ -64,9 +94,9 @@ Final-year Computer Engineering student at Fırat University (expected graduatio
 
 ## Current Learning
 
-- AI-powered solutions with Azure Database for PostgreSQL — in progress.
-- Enterprise AI integration, RAG and cloud-native application development.
-- Completed: [Get started with Azure AI apps and agents](https://learn.microsoft.com/en-us/training/paths/get-started-ai-apps-agents/) (Microsoft Learn, Dec 2026).
+- **In progress:** AI-powered solutions with Azure Database for PostgreSQL.
+- **Focus:** Enterprise AI integration, RAG and cloud-native application development.
+- **Completed:** [Get started with Azure AI apps and agents](https://learn.microsoft.com/en-us/training/paths/get-started-ai-apps-agents/) (Microsoft Learn, Dec 2026).
 
 ## Education & Languages
 
