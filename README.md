@@ -102,4 +102,4 @@ Market data scanner for cross-exchange price discrepancies; no live execution.
 
 **B.Sc. in Computer Engineering** — Fırat University (expected 2027)
 
-Turkish Native · English B2
+Turkish (Native) · English (B2)
